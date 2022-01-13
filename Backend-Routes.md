@@ -19,4 +19,4 @@
 - ```GET /api/reviews/:id``` -returns a particular review for a business
 - ```POST /api/businesses/:id/reviews``` -create a review for a business
 - ```PATCH /api/reviews/:id``` -update a particular review
-- ```DELETE /api/reviews/:id` -delete a particular review
+- ```DELETE /api/reviews/:id``` -delete a particular review

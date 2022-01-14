@@ -19,10 +19,10 @@
 | ```name```         | string    | not null, indexed     |
 | ```address```      | string    | not null, unique      |
 | ```city```         | string    | not null              |
+| ```state```        | string    | not null              |
 | ```zip_code```     | string    | not null              |
 | ```phone_number``` | string    | not null              |
 | ```website```      | string    |                       |
-| ```address```      | string    | not null              |
 | ```open```         | dateTime  | not null              |
 | ```close```        | dateTime  | not null              |
 | ```category```     | string    | not null              |

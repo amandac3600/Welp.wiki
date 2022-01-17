@@ -5,7 +5,7 @@
 - ```/signup```
   - ```SignupForm```
 
-- ```/users/:user_id/reviews
+- ```/users/:user_id/reviews```
   - ```UserReviewsIndex```
     - ```UserReviewsIndexItem```
 - ```/businesses```

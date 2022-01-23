@@ -26,7 +26,6 @@
 | ```close```        | datetime  | not null              |
 | ```category```     | string    | not null              |
 | ```price```        | string    | not null              |
-| ```photo_url```    | string    |                       |
 | ```created_at```   | datetime  | not null              |
 | ```updated_at```   | datetime  | not null              |
 - a ```business``` has many ```reviews``` 

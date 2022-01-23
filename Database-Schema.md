@@ -22,8 +22,8 @@
 | ```zip_code```     | string    | not null              |
 | ```phone_number``` | string    | not null              |
 | ```website```      | string    |                       |
-| ```open```         | dateTime  | not null              |
-| ```close```        | dateTime  | not null              |
+| ```open```         | datetime  | not null              |
+| ```close```        | datetime  | not null              |
 | ```category```     | string    | not null              |
 | ```price```        | string    | not null              |
 | ```created_at```   | dateTime  | not null              |

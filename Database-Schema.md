@@ -26,8 +26,8 @@
 | ```close```        | datetime  | not null              |
 | ```category```     | string    | not null              |
 | ```price```        | string    | not null              |
-| ```created_at```   | dateTime  | not null              |
-| ```updated_at```   | dateTime  | not null              |
+| ```created_at```   | datetime  | not null              |
+| ```updated_at```   | datetime  | not null              |
 - a ```business``` has many ```reviews``` 
 
 ## reviews
@@ -38,7 +38,7 @@
 | ```body```        | string    | not null                       |
 | ```user_id```     | integer   | not null, indexed, foreign key |
 | ```business_id``` | integer   | not null, indexed, foreign key |
-| ```created_at```  | dateTime  | not null                       |
-| ```updated_at```  | dateTime  | not null                       |
+| ```created_at```  | datetime  | not null                       |
+| ```updated_at```  | datetime  | not null                       |
 - a ```review``` belongs to one ```user``` 
 - a ```review``` belongs to one ```business``` 

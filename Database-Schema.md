@@ -28,6 +28,7 @@
 | ```price```        | string    | not null              |
 | ```created_at```   | datetime  | not null              |
 | ```updated_at```   | datetime  | not null              |
+| ```photo_url```    | string    |                       |
 - a ```business``` has many ```reviews``` 
 
 ## reviews

@@ -20,6 +20,8 @@
 | ```city```         | string    | not null              |
 | ```state```        | string    | not null              |
 | ```zip_code```     | string    | not null              |
+| ```lat```          | decimal   | not null              |
+| ```lng```          | decimal   | not null              |
 | ```phone_number``` | string    | not null              |
 | ```website```      | string    |                       |
 | ```open```         | datetime  | not null              |
